@@ -176,12 +176,12 @@ function refusalReport(dir: string, root: 'game' | 'app', caps: DossierCaps, err
   ].join('\n');
 }
 
-// Twin Peaks Café entry notes (authored for this submission):
-// - game/index.html holds the 15 watercolour levels, each hiding
-//   exactly 7 differences between Morning A and Morning B.
-// - game/achievements.js adds the trophy panel and the daily
-//   challenge shortcut (press A) on top of the same progress store.
-// - screenshots/ shows real browser renders with found markers
-//   and the remaining counter, staged via ?level=N&found=3.
-// The dossier builder above copies game/ and screenshots/ as-is;
-// no build step, no network request, fully offline play.
+// Twin Peaks Café entry notes v2 (18 levels, Rush + Expedition):
+// - game/index.html: 18 watercolour levels, 126 differences,
+//   Rush timer mode and auto-pause when the tab hides.
+// - game/achievements.js: trophy panel reading real progress.
+// - game/expedition.js: daily five-stop route with passport stamps.
+// - screenshots/: real renders, found markers, remaining counter.
+// Fully offline, no build step, dossier copies files as-is.
+const ENTRY_TITLE = 'Twin Peaks Café — Spot the Difference';
+void ENTRY_TITLE;
