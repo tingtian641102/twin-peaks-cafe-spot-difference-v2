@@ -93,7 +93,7 @@ button.on{background:linear-gradient(180deg,#ffd97a,var(--gold));color:#402b12;f
  <button class="ghost" id="share">📋 Share score</button>
  <button id="next" disabled>Next level →</button>
 </div>
-<div class="keys">Keys: H hint · Z zoom · P pause · R restart · M mute · T rush · C share · A achievements</div>
+<div class="keys">Keys: H hint · Z zoom · P pause · R restart · M mute · T rush · C share · A achievements · E expedition</div>
 <div id="overlay"><div class="card">
  <h2 id="ovTitle">Level complete!</h2>
  <div class="stars" id="ovStars"></div>
@@ -498,4 +498,4 @@ function frame(ts){const dt=Math.min(.05,(ts-lastTs)/1000||0);lastTs=ts;
  floaters=floaters.filter(f=>now-f.t<1180);
  requestAnimationFrame(frame)}
 if(!_q.has("level"))startLevel();requestAnimationFrame(frame);
-</script><script src="achievements.js"></script></body></html>
+</script><script src="achievements.js"></script><script src="expedition.js"></script></body></html>

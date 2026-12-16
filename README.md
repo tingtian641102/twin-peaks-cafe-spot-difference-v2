@@ -27,6 +27,7 @@ Fully offline: no network requests, no libraries. Scenes live in `game/assets/`;
 - Keys: H hint · Z zoom · P pause · R restart · M mute · T rush · C share · A achievements
 - Rush mode: 90-second countdown, +6s per find, −4s per miss, leftover time converts to bonus points
 - Achievements panel with daily challenge, share-score clipboard button
+- Daily Expedition: a date-seeded five-stop route with a stamped passport, streaks and a route map (E key)
 
 ## Handing it in
 
